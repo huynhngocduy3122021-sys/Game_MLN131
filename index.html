@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fa">
+  <meta name="description" content="Tôi là ai? Cơ cấu xã hội - giai cấp và liên minh giai cấp tầng lớp ở Việt Nam. Bộ thẻ trình chiếu gồm 5 vòng chính và 3 vòng phụ.">
+  <title>Tôi là ai? – Cơ cấu xã hội - giai cấp và liên minh giai cấp tầng lớp ở Việt Nam</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f6fa'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Georgia' font-size='52' fill='%23855715'%3E?%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="5"/><path d="m12 12 9 9m-4-4 3-3m-6 0 3-3"/></symbol>
+    </defs>
+  </svg>
+  <main class="app-shell">
+    <header class="game-heading">
+      <p class="eyebrow">HÀNH TRÌNH NHẬN DIỆN XÃ HỘI</p>
+      <h1>TÔI LÀ <em>AI?</em></h1>
+      <p class="game-subtitle">GIẢI MÃ VAI TRÒ XÃ HỘI</p>
+      <p class="topic">Cơ cấu xã hội - giai cấp và liên minh giai cấp tầng lớp ở Việt Nam</p>
+    </header>
+
+    <div class="game-layout">
+      <nav class="journey" aria-label="Chọn vòng chơi">
+        <h2><span aria-hidden="true">◆</span> HÀNH TRÌNH</h2>
+        <div class="round-group">
+          <h3>5 VÒNG CHÍNH</h3>
+          <div id="main-rounds" class="round-list"></div>
+        </div>
+        <div class="round-group bonus-group">
+          <h3>3 VÒNG PHỤ</h3>
+          <div id="bonus-rounds" class="round-list"></div>
+        </div>
+      </nav>
+
+      <section class="play-area" aria-label="Thẻ giải mã">
+        <div class="round-meta">
+          <span id="round-label">VÒNG 01 / 05</span>
+          <span id="status-label">Danh tính bí mật</span>
+        </div>
+        <article id="mystery-card" class="mystery-card">
+          <span class="corner top-left" aria-hidden="true"></span>
+          <span class="corner top-right" aria-hidden="true"></span>
+          <span class="corner bottom-left" aria-hidden="true"></span>
+          <span class="corner bottom-right" aria-hidden="true"></span>
+          <div id="mystery-content" class="mystery-content">
+            <div class="mystery-symbol" aria-hidden="true">
+              <svg viewBox="0 0 320 150"><g fill="none" stroke="currentColor"><ellipse cx="160" cy="75" rx="132" ry="58"/><ellipse cx="160" cy="75" rx="105" ry="62" transform="rotate(-22 160 75)"/><ellipse cx="160" cy="75" rx="105" ry="62" transform="rotate(22 160 75)"/><circle cx="160" cy="75" r="55"/><circle cx="160" cy="75" r="46" stroke-dasharray="2 8"/></g></svg>
+              <span>?</span>
+            </div>
+            <h2>Ẩn sau gợi ý, tôi là ai?</h2>
+            <p>Mở từng gợi ý để khám phá danh tính.</p>
+          </div>
+          <div id="answer-content" class="answer-content" hidden>
+            <figure class="answer-figure">
+              <img id="answer-image" alt="" decoding="async">
+              <figcaption><a id="answer-image-source" href="#" target="_blank" rel="noopener noreferrer">Nguồn hình ảnh</a><small id="answer-image-credit" hidden></small></figcaption>
+            </figure>
+            <div class="answer-copy">
+              <p class="answer-eyebrow">DANH TÍNH ĐƯỢC GIẢI MÃ</p>
+              <h2 id="answer-title"></h2>
+              <p id="answer-explanation"></p>
+            </div>
+          </div>
+        </article>
+
+        <div class="hints-heading">
+          <h2><svg><use href="#i-key"/></svg> MANH MỐI GIẢI MÃ</h2>
+          <span id="hints-count">0 / 3 đã mở</span>
+        </div>
+        <div class="hints-grid">
+          <button class="hint-card" data-hint="0" aria-label="Mở gợi ý 1">
+            <span class="hint-inner">
+              <span class="hint-front"><b>GỢI Ý 01 · KHÓ</b><svg><use href="#i-lock"/></svg><span>Khó</span></span>
+              <span class="hint-back" aria-hidden="true"><b>GỢI Ý 01 · KHÓ</b><span class="hint-text"></span></span>
+            </span>
+          </button>
+          <button class="hint-card" data-hint="1" aria-label="Mở gợi ý 2" disabled>
+            <span class="hint-inner">
+              <span class="hint-front"><b>GỢI Ý 02 · TRUNG BÌNH</b><svg><use href="#i-lock"/></svg><span>Trung bình</span></span>
+              <span class="hint-back" aria-hidden="true"><b>GỢI Ý 02 · TRUNG BÌNH</b><span class="hint-text"></span></span>
+            </span>
+          </button>
+          <button class="hint-card" data-hint="2" aria-label="Mở gợi ý 3" disabled>
+            <span class="hint-inner">
+              <span class="hint-front"><b>GỢI Ý 03 · DỄ</b><svg><use href="#i-lock"/></svg><span>Dễ</span></span>
+              <span class="hint-back" aria-hidden="true"><b>GỢI Ý 03 · DỄ</b><span class="hint-text"></span></span>
+            </span>
+          </button>
+        </div>
+
+        <div class="controls" aria-label="Điều khiển thẻ">
+          <button id="previous-btn" class="button quiet-button" title="Vòng trước (P hoặc phím mũi tên trái)" disabled>Vòng trước</button>
+          <div class="reveal-controls">
+            <button id="hint-btn" class="button gold-button" title="Mở gợi ý tiếp theo (H)"><svg><use href="#i-key"/></svg> Mở gợi ý</button>
+            <button id="answer-btn" class="button outline-button" title="Hiện đáp án (A)">Hiện đáp án</button>
+          </div>
+          <button id="next-btn" class="button quiet-button" title="Vòng tiếp (N hoặc phím mũi tên phải)">Vòng tiếp</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript>Vui lòng bật JavaScript để mở các thẻ gợi ý.</noscript>
+</body>
+</html>
