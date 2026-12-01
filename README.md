@@ -47,3 +47,5 @@ node --test tests/game.test.js
 ```
 
 Kiểm tra đủ 8 đáp án/24 gợi ý, mở thẻ tuần tự, chuyển giữa vòng chính và vòng phụ, quay lại giữ trạng thái và chơi lại.
+
+Game
