@@ -5,8 +5,8 @@ const QUESTIONS = [
   {
     "answer": "Giai cấp công nhân Việt Nam",
     "hints": [
-      "Tôi là một lực lượng xã hội có vai trò quan trọng trong quá trình công nghiệp hóa, hiện đại hóa đất nước.",
-      "Tôi đại diện cho phương thức sản xuất tiên tiến và giữ vai trò nòng cốt trong liên minh với các lực lượng xã hội khác.",
+      "Tôi gắn liền với sự phát triển của nền sản xuất hiện đại và có vai trò quan trọng trong quá trình chuyển đổi nền kinh tế.",
+      "Tôi là lực lượng đi đầu trong công nghiệp hóa, hiện đại hóa và giữ vai trò nòng cốt trong một khối liên minh quan trọng.",
       "Tôi là giai cấp lãnh đạo cách mạng Việt Nam thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
     ],
     "explanation": "Giai cấp công nhân giữ vai trò lãnh đạo thông qua Đảng Cộng sản Việt Nam và là lực lượng nòng cốt trong khối liên minh.",
@@ -18,9 +18,9 @@ const QUESTIONS = [
   {
     "answer": "Giai cấp nông dân Việt Nam",
     "hints": [
-      "Khi nền kinh tế phát triển và chuyển dịch cơ cấu, số lượng và tỷ trọng của tôi trong xã hội cũng có sự thay đổi.",
-      "Tôi là một lực lượng quan trọng trong khối liên minh và góp phần bảo đảm sự phát triển ổn định của đất nước.",
-      "Tôi gắn bó chủ yếu với hoạt động sản xuất nông nghiệp, đời sống nông thôn và xây dựng nông thôn mới."
+      "Khi nền kinh tế chuyển dịch theo hướng công nghiệp hóa, tỷ trọng của tôi có xu hướng giảm nhưng vai trò của tôi vẫn rất quan trọng.",
+      "Tôi góp phần bảo đảm an ninh lương thực, phát triển kinh tế nông thôn và giữ gìn những giá trị văn hóa truyền thống.",
+      "Tôi là lực lượng gắn bó trực tiếp với sản xuất nông nghiệp và giữ vai trò quan trọng trong xây dựng nông thôn mới."
     ],
     "explanation": "Giai cấp nông dân là lực lượng quan trọng trong khối liên minh, gắn với sản xuất nông nghiệp và xây dựng nông thôn mới.",
     "image": "assets/02-nong-dan.jpg",
@@ -31,9 +31,9 @@ const QUESTIONS = [
   {
     "answer": "Đội ngũ trí thức Việt Nam",
     "hints": [
-      "Vai trò của tôi ngày càng quan trọng khi khoa học, công nghệ và đổi mới sáng tạo phát triển.",
-      "Tôi góp phần tạo ra, truyền bá và ứng dụng tri thức vào các lĩnh vực của đời sống xã hội.",
-      "Tôi là lực lượng lao động sáng tạo đặc biệt quan trọng trong xây dựng nền kinh tế tri thức và công nghiệp hóa, hiện đại hóa."
+      "Giá trị mà tôi tạo ra không chỉ được đo bằng sản phẩm vật chất mà còn bằng những đóng góp vào sự phát triển của tri thức và xã hội.",
+      "Tôi góp phần nghiên cứu, sáng tạo, truyền bá và ứng dụng những thành tựu khoa học – công nghệ.",
+      "Tôi là lực lượng lao động sáng tạo đặc biệt quan trọng trong phát triển kinh tế tri thức và công nghiệp hóa, hiện đại hóa."
     ],
     "explanation": "Đội ngũ trí thức tạo ra, truyền bá và ứng dụng tri thức, góp phần phát triển khoa học, công nghệ và đổi mới sáng tạo.",
     "image": "assets/03-tri-thuc.jpg",
@@ -42,68 +42,29 @@ const QUESTIONS = [
     "imageCredit": ""
   },
   {
-    "answer": "Liên minh giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức",
+    "answer": "Đội ngũ doanh nhân Việt Nam",
     "hints": [
-      "Tôi được hình thành từ sự hợp tác giữa các lực lượng xã hội có vị trí và vai trò khác nhau nhưng cùng hướng đến mục tiêu chung.",
-      "Tôi góp phần tạo nên nền tảng chính trị – xã hội vững chắc cho công cuộc xây dựng chủ nghĩa xã hội.",
-      "Tôi là sự liên kết giữa ba lực lượng tiêu biểu: người lao động công nghiệp, người sản xuất nông nghiệp và người lao động trí óc."
+      "Sự phát triển của tôi gắn với quá trình đổi mới nền kinh tế và sự mở rộng của các thành phần kinh tế.",
+      "Tôi góp phần huy động nguồn lực, thúc đẩy sản xuất, tạo việc làm và nâng cao năng lực cạnh tranh của nền kinh tế.",
+      "Tôi là những người tổ chức, quản lý hoạt động kinh doanh, phát triển doanh nghiệp và góp phần tạo ra của cải cho xã hội."
     ],
-    "explanation": "Ba lực lượng hợp tác vì mục tiêu chung, tạo nền tảng chính trị – xã hội cho xây dựng chủ nghĩa xã hội.",
-    "image": "assets/04-lien-minh.jpg",
-    "imageAlt": "Diễn đàn hợp tác giữa nhà nông và các lực lượng hỗ trợ",
-    "imageSource": "https://thanglong.baochinhphu.vn/phat-huy-vai-tro-lien-ket-4-nha-tai-dien-dan-khuyen-nong-nhip-cau-nha-nong-103260415132519095.htm",
+    "explanation": "Đội ngũ doanh nhân tổ chức hoạt động kinh doanh, huy động nguồn lực, tạo việc làm và góp phần phát triển kinh tế.",
+    "image": "assets/04-doanh-nhan.jpg",
+    "imageAlt": "Cuộc gặp mặt đại diện doanh nghiệp nhân Ngày Doanh nhân Việt Nam",
+    "imageSource": "https://baochinhphu.vn/thu-tuong-xay-dung-doi-ngu-doanh-nhan-lon-manh-trong-ky-nguyen-vuon-minh-cua-dan-toc-10224100411341894.htm",
     "imageCredit": ""
   },
   {
-    "answer": "Liên minh về kinh tế",
+    "answer": "Phụ nữ Việt Nam",
     "hints": [
-      "Tôi giúp các giai cấp, tầng lớp trong khối liên minh gắn kết thông qua những lợi ích thiết thực.",
-      "Tôi được thực hiện thông qua hợp tác sản xuất, phát triển các ngành và ứng dụng khoa học, kỹ thuật.",
-      "Tôi hướng đến đáp ứng nhu cầu, lợi ích vật chất và xây dựng cơ sở vật chất – kỹ thuật cho chủ nghĩa xã hội."
+      "Tôi hiện diện trong nhiều giai cấp, tầng lớp và có những đóng góp quan trọng trong cả đời sống gia đình lẫn xã hội.",
+      "Việc phát huy vai trò của tôi gắn liền với thực hiện bình đẳng giới, nâng cao trình độ và tạo cơ hội tham gia các lĩnh vực kinh tế, chính trị, văn hóa.",
+      "Tôi là lực lượng có vai trò quan trọng trong lao động, xây dựng gia đình, nuôi dưỡng thế hệ tương lai và sự phát triển của đất nước."
     ],
-    "explanation": "Hợp tác sản xuất và ứng dụng khoa học, kỹ thuật gắn kết lợi ích vật chất, góp phần xây dựng cơ sở vật chất – kỹ thuật.",
-    "image": "assets/05-kinh-te.jpg",
-    "imageAlt": "Các lực lượng trao đổi trên cánh đồng lúa",
-    "imageSource": "https://thanglong.baochinhphu.vn/phat-huy-vai-tro-lien-ket-4-nha-tai-dien-dan-khuyen-nong-nhip-cau-nha-nong-103260415132519095.htm",
-    "imageCredit": ""
-  },
-  {
-    "answer": "Liên minh về chính trị",
-    "hints": [
-      "Tôi giúp các lực lượng trong xã hội thống nhất về mục tiêu và định hướng phát triển đất nước.",
-      "Tôi góp phần củng cố sự đoàn kết, ổn định và sức mạnh của hệ thống chính trị.",
-      "Tôi hướng đến bảo vệ chế độ chính trị, giữ vững độc lập dân tộc và định hướng đi lên chủ nghĩa xã hội."
-    ],
-    "explanation": "Thống nhất mục tiêu chính trị giúp củng cố đoàn kết, giữ vững độc lập dân tộc và định hướng xã hội chủ nghĩa.",
-    "image": "assets/06-chinh-tri.jpg",
-    "imageAlt": "Hội nghị về vai trò đại diện các tầng lớp nhân dân",
-    "imageSource": "https://thanglong.baochinhphu.vn/khang-dinh-vai-tro-la-to-chuc-dai-dien-cho-cac-tang-lop-nhan-dan-103240618152806764.htm",
-    "imageCredit": ""
-  },
-  {
-    "answer": "Liên minh về văn hóa – xã hội",
-    "hints": [
-      "Tôi hướng đến việc nâng cao chất lượng cuộc sống, không chỉ quan tâm đến tăng trưởng kinh tế.",
-      "Tôi chú trọng thu hẹp khoảng cách giàu nghèo, nâng cao chất lượng nguồn nhân lực và thực hiện các chính sách xã hội.",
-      "Tôi gắn phát triển văn hóa với tiến bộ, công bằng xã hội, chăm sóc sức khỏe và bảo đảm an sinh xã hội."
-    ],
-    "explanation": "Liên minh gắn phát triển văn hóa với tiến bộ, công bằng và an sinh xã hội, hướng tới nâng cao chất lượng cuộc sống.",
-    "image": "assets/07-van-hoa-xa-hoi.jpg",
-    "imageAlt": "Bác sĩ khám sức khỏe cho người dân",
-    "imageSource": "https://tphcm.baochinhphu.vn/kham-suc-khoe-toan-dan-tu-chinh-sach-den-quan-ly-suc-khoe-lau-dai-101261019184921444.htm",
-    "imageCredit": ""
-  },
-  {
-    "answer": "Cơ cấu xã hội – giai cấp",
-    "hints": [
-      "Tôi phản ánh sự tồn tại và mối quan hệ giữa những nhóm người có vị trí khác nhau trong xã hội.",
-      "Sự biến đổi của tôi gắn liền với sự biến đổi của cơ cấu kinh tế trong thời kỳ quá độ lên chủ nghĩa xã hội.",
-      "Tôi là hệ thống các giai cấp, tầng lớp cùng những quan hệ về sở hữu tư liệu sản xuất, tổ chức quản lý sản xuất và địa vị chính trị – xã hội."
-    ],
-    "explanation": "Hệ thống các giai cấp, tầng lớp và quan hệ giữa họ; sự biến đổi của hệ thống này gắn với biến đổi của cơ cấu kinh tế.",
-    "image": "assets/08-co-cau.png",
-    "imageAlt": "Biểu đồ lao động theo khu vực kinh tế giai đoạn 2021–2025",
-    "imageSource": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/thi-truong-lao-dong-viec-lam-cua-viet-nam-nam-2025-nhung-diem-sang-va-han-che/",
+    "explanation": "Phụ nữ là lực lượng xã hội hiện diện trong nhiều giai cấp, tầng lớp; đóng góp trong gia đình và các lĩnh vực của đời sống xã hội, không phải một giai cấp riêng biệt.",
+    "image": "assets/05-phu-nu.jpg",
+    "imageAlt": "Đại diện phụ nữ Việt Nam tại hội nghị đối thoại về bình đẳng giới và phát triển kinh tế – xã hội",
+    "imageSource": "https://baochinhphu.vn/phu-nu-dong-gop-tich-cuc-trong-phat-trien-kinh-te-xa-hoi-102221015161808346.htm",
     "imageCredit": ""
   }
 ];
@@ -164,27 +125,25 @@ function initializeGame() {
     button.type = 'button';
     button.className = 'round-button';
     button.dataset.round = index;
-    const isBonus = index >= MAIN_ROUNDS;
-    const localNumber = isBonus ? index - MAIN_ROUNDS + 1 : index + 1;
-    button.setAttribute('aria-label', `${isBonus ? 'Vòng phụ' : 'Vòng chính'} ${localNumber}`);
+    const localNumber = index + 1;
+    button.setAttribute('aria-label', `Vòng ${localNumber}`);
     const number = document.createElement('span');
     number.className = 'round-number';
     number.textContent = pad(localNumber);
     const label = document.createElement('span');
     label.className = 'round-name';
-    label.textContent = isBonus ? `Vòng phụ ${localNumber}` : `Danh tính ${pad(localNumber)}`;
+    label.textContent = `Danh tính ${pad(localNumber)}`;
     button.append(number, label);
     button.addEventListener('click', () => { deck.goTo(index); render(); });
-    $(isBonus ? 'bonus-rounds' : 'main-rounds').append(button);
+    $('main-rounds').append(button);
     roundButtons.push(button);
   });
 
   function render() {
     const question = QUESTIONS[deck.roundIndex];
     const state = deck.current;
-    const isBonus = deck.roundIndex >= MAIN_ROUNDS;
-    const localNumber = isBonus ? deck.roundIndex - MAIN_ROUNDS + 1 : deck.roundIndex + 1;
-    $('round-label').textContent = `${isBonus ? 'VÒNG PHỤ' : 'VÒNG'} ${pad(localNumber)} / ${pad(isBonus ? QUESTIONS.length - MAIN_ROUNDS : MAIN_ROUNDS)}`;
+    const localNumber = deck.roundIndex + 1;
+    $('round-label').textContent = `VÒNG ${pad(localNumber)} / ${pad(QUESTIONS.length)}`;
     $('status-label').textContent = state.revealed ? 'Đã mở danh tính' : 'Danh tính bí mật';
     $('hints-count').textContent = `${state.hintCount} / 3 đã mở`;
     $('mystery-content').hidden = state.revealed;
@@ -218,7 +177,7 @@ function initializeGame() {
     $('hint-btn').disabled = state.hintCount === 3;
     $('answer-btn').disabled = state.revealed;
     $('previous-btn').disabled = deck.roundIndex === 0;
-    $('next-btn').textContent = deck.roundIndex === QUESTIONS.length - 1 ? 'Chơi lại' : deck.roundIndex === MAIN_ROUNDS - 1 ? 'Sang vòng phụ' : 'Vòng tiếp';
+    $('next-btn').textContent = deck.roundIndex === QUESTIONS.length - 1 ? 'Chơi lại' : 'Vòng tiếp';
     $('announcer').textContent = `${$('round-label').textContent}. ${state.revealed ? question.answer : `Đã mở ${state.hintCount} gợi ý.`}`;
   }
 
@@ -243,7 +202,7 @@ function initializeGame() {
       event.preventDefault();
       const button = $(shortcuts[key]);
       if (!button.disabled) button.click();
-    } else if (/^[1-8]$/.test(key)) {
+    } else if (/^[1-5]$/.test(key)) {
       event.preventDefault();
       deck.goTo(Number(key) - 1);
       render();

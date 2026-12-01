@@ -79,7 +79,6 @@ h1 em { color: var(--gold-light); font-style: normal; }
 .round-button.active { color: var(--gold-light); border-color: #bd9752; background: linear-gradient(90deg, #f9e7c5, #fff7e9); }
 .round-button.active .round-number { color: var(--gold); }
 .round-button.done:not(.active) { color: var(--green); }
-.bonus-group { border-top: 1px solid var(--line); padding-top: clamp(10px, 1.8vh, 20px); }
 .play-area {
   min-height: 0;
   min-width: 0;
@@ -170,7 +169,7 @@ h1 em { color: var(--gold-light); font-style: normal; }
 .quiet-button:hover:not(:disabled) { color: var(--gold-light); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
-/* Laptops: retain all eight navigation buttons and all three clue cards. */
+/* Laptops: retain all five navigation buttons and all three clue cards. */
 @media (max-height: 760px) and (min-width: 801px) {
   .app-shell { padding-top: 14px; padding-bottom: 16px; gap: 15px; }
   .eyebrow { font-size: .75rem; }
@@ -204,11 +203,10 @@ h1 em { color: var(--gold-light); font-style: normal; }
   .game-subtitle { font-size: .7rem; margin-top: 2px; letter-spacing: .17em; }
   .topic { font-size: 16px; line-height: 1.35; margin-top: 7px; }
   .game-layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 12px; }
-  .journey { display: grid; grid-template-columns: 5fr 3fr; gap: 12px; padding: 0; }
+  .journey { display: grid; grid-template-columns: 1fr; gap: 12px; padding: 0; }
   .journey h2 { display: none; }
   .round-group h3 { font-size: .7rem; margin-bottom: 4px; }
   .round-list { display: flex; gap: 4px; }
-  .bonus-group { border: 0; padding: 0; }
   .round-button { justify-content: center; min-height: 30px; padding: 3px; flex: 1; border-color: #c7d1de; }
   .round-number { min-width: auto; font-size: 1rem; }
   .round-name { display: none; }
